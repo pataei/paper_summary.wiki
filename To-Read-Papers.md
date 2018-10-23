@@ -1,0 +1,18 @@
+A list of papers I want to read, hopefully, the list doesn't just grow over time :D
+### From here and there:
+* [Type Systems](http://lucacardelli.name/papers/typesystems.pdf), Luca Cardelli
+* [Why Functional Programming Matters](https://www.cs.kent.ac.uk/people/staff/dat/miranda/whyfp90.pdf), John Hughes
+* [An Axiomatic Basis for Computer Programming](https://www.cs.cmu.edu/~crary/819-f09/Hoare69.pdf), C. A. R. Hoare
+* [An Introduction to Operational Semantics and Abstract Machines](https://www.cs.bham.ac.uk/~hxt/research/principles-of-programming-languages-notes.pdf), Hayo Thielecke
+* [Programming with Astract Data Types](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.136.3043&rep=rep1&type=pdf), Barbara Liskov 
+* [Functional Pearls: Monadic Parsing in Haskell](http://www.cs.nott.ac.uk/~pszgmh/pearl.pdf), Graham Hutton and Erik Meijer
+* [The Next 700 Programming Languages](https://www.cs.cmu.edu/~crary/819-f09/Landin66.pdf), P. J. Landin 
+
+### Refs from the Software Foundation series:
+* [A Gentle Introduction to Type Classes and Relations in Coq](http://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf), Pierre Castéran
+
+### Refs from the Haskell Programming book:
+* [A Tutorial to Lambda Calculus](http://www.inf.fu-berlin.de/lehre/WS03/alpi/lambda.pdf), Ra´ul Rojas
+* [Introduction to Lambda Calculus](http://www.cse.chalmers.se/research/group/logic/TypesSS05/Extra/geuvers.pdf), Henk Barendregt and Erik Barendsen
+* [Proofs and Types](http://www.paultaylor.eu/stable/prot.pdf), JEAN-YVES GIRARD
+* [How to Make Ad-hoc Polymorphism Less Ad-hoc](http://people.csail.mit.edu/dnj/teaching/6898/papers/wadler88.pdf), Philip Wadler and Stephen Bolt
