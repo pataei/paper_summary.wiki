@@ -16,3 +16,4 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [Introduction to Lambda Calculus](http://www.cse.chalmers.se/research/group/logic/TypesSS05/Extra/geuvers.pdf), Henk Barendregt and Erik Barendsen
 * [Proofs and Types](http://www.paultaylor.eu/stable/prot.pdf), JEAN-YVES GIRARD
 * [How to Make Ad-hoc Polymorphism Less Ad-hoc](http://people.csail.mit.edu/dnj/teaching/6898/papers/wadler88.pdf), Philip Wadler and Stephen Bolt
+* [The Expression Problem](http://homepages.inf.ed.ac.uk/wadler/papers/expression/expression.txt), Philip Wadler
