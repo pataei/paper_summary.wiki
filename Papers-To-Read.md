@@ -7,6 +7,8 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [Programming with Astract Data Types](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.136.3043&rep=rep1&type=pdf), Barbara Liskov 
 * [Functional Pearls: Monadic Parsing in Haskell](http://www.cs.nott.ac.uk/~pszgmh/pearl.pdf), Graham Hutton and Erik Meijer
 * [The Next 700 Programming Languages](https://www.cs.cmu.edu/~crary/819-f09/Landin66.pdf), P. J. Landin 
+* [Notions of Computation and Monads](http://fsl.cs.illinois.edu/pubs/moggi-1991-ic.pdf), Eugenio Moggi
+* [Monads for Functional Programming](http://homepages.inf.ed.ac.uk/wadler/papers/marktoberdorf/baastad.pdf), Philip Wadler
 
 ### Refs from the Software Foundation series:
 * [A Gentle Introduction to Type Classes and Relations in Coq](http://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf), Pierre Castéran
