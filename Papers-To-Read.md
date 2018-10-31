@@ -9,6 +9,7 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [The Next 700 Programming Languages](https://www.cs.cmu.edu/~crary/819-f09/Landin66.pdf), P. J. Landin 
 * [Notions of Computation and Monads](http://fsl.cs.illinois.edu/pubs/moggi-1991-ic.pdf), Eugenio Moggi
 * [Monads for Functional Programming](http://homepages.inf.ed.ac.uk/wadler/papers/marktoberdorf/baastad.pdf), Philip Wadler
+* Section 4 of [Local Type Inference](http://www.cis.upenn.edu/~bcpierce/papers/lti-toplas.pdf), Pierce and Turner
 
 ### Refs from the Software Foundation series:
 * [A Gentle Introduction to Type Classes and Relations in Coq](http://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf), Pierre Castéran
