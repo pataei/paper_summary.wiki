@@ -10,6 +10,7 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [Notions of Computation and Monads](http://fsl.cs.illinois.edu/pubs/moggi-1991-ic.pdf), Eugenio Moggi
 * [Monads for Functional Programming](http://homepages.inf.ed.ac.uk/wadler/papers/marktoberdorf/baastad.pdf), Philip Wadler
 * Section 4 of [Local Type Inference](http://www.cis.upenn.edu/~bcpierce/papers/lti-toplas.pdf), Pierce and Turner
+* [Contextual Modal Type Theory](https://www.cs.cmu.edu/~fp/papers/tocl07.pdf), ALEKSANDAR NANEVSKI, FRANK PFENNING, and BRIGITTE PIENTKA
 
 ### Refs from the Software Foundation series:
 * [A Gentle Introduction to Type Classes and Relations in Coq](http://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf), Pierre Castéran
@@ -23,3 +24,6 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [The Implementation of Functional Programming Languages](http://research.microsoft.com/en-us/um/people/simonpj/papers/slpj-book-1987/index.htm), Simon Peyton Jones
 * [Fundamental Concepts in Programming Languages](http://www.cs.cmu.edu/~crary/819-f09/Strachey67.pdf), Christopher Strachey (note: page 11: currying)
 * [Point-free Program Calculation](http://www4.di.uminho.pt/~mac/Publications/phd.pdf), Manuel Alcino Pereira da Cunha
+
+### Languages/tools to play around with:
+* [Elm](https://elm-lang.org)
