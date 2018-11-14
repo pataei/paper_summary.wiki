@@ -12,6 +12,7 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * Section 4 of [Local Type Inference](http://www.cis.upenn.edu/~bcpierce/papers/lti-toplas.pdf), Pierce and Turner
 * [Contextual Modal Type Theory](https://www.cs.cmu.edu/~fp/papers/tocl07.pdf), ALEKSANDAR NANEVSKI, FRANK PFENNING, and BRIGITTE PIENTKA
 * [Gradual Typing for Functional Languages](http://scheme2006.cs.uchicago.edu/13-siek.pdf), Jeremy G. Siek and Walid Taha
+* [Refined Criteria for Gradual Typing](http://drops.dagstuhl.de/opus/volltexte/2015/5031/pdf/21.pdf), Jeremy G. Siek, Michael M. Vitousek, Matteo Cimini, andJohn Tang Boyland
 
 ### Refs from the Software Foundation series:
 * [A Gentle Introduction to Type Classes and Relations in Coq](http://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf), Pierre Castéran
