@@ -29,3 +29,6 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 
 ### Languages/tools to play around with:
 * [Elm](https://elm-lang.org)
+
+### Useful references:
+* [Practical Foundations for Programming Languages](https://www.cs.cmu.edu/~rwh/pfpl/2nded.pdf), Robert Harper
