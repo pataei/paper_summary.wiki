@@ -14,6 +14,8 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [Gradual Typing for Functional Languages](http://scheme2006.cs.uchicago.edu/13-siek.pdf), Jeremy G. Siek and Walid Taha
 * [Refined Criteria for Gradual Typing](http://drops.dagstuhl.de/opus/volltexte/2015/5031/pdf/21.pdf), Jeremy G. Siek, Michael M. Vitousek, Matteo Cimini, andJohn Tang Boyland
 * [A Syntactic Approach to Type Soundness](https://web.eecs.umich.edu/~weimerw/2008-615/reading/wright92syntactic.pdf), Andrew K. Wright and Matthias Felleisen
+* Algebra of Programming, Richard Bird and Oege de Moor
+* [Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire](http://axiom-wiki.newsynthesis.org/public/refs/Meijer-db-utwente-40501F46.pdf), E. Meijer, M. Fokkinga, and R. Paterson
 
 ### Refs from the Software Foundation series:
 * [A Gentle Introduction to Type Classes and Relations in Coq](http://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf), Pierre Castéran
