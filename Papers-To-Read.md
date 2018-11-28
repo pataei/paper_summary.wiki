@@ -35,3 +35,7 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 
 ### Useful references:
 * [Practical Foundations for Programming Languages](https://www.cs.cmu.edu/~rwh/pfpl/2nded.pdf), Robert Harper
+
+### Books to read just for fun:
+* Proofs from the Book, Martin Aigner and Gunter Ziegler
+* On Numbers and Games, John Conway
