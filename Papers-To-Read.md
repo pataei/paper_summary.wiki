@@ -29,6 +29,8 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [The Implementation of Functional Programming Languages](http://research.microsoft.com/en-us/um/people/simonpj/papers/slpj-book-1987/index.htm), Simon Peyton Jones
 * [Fundamental Concepts in Programming Languages](http://www.cs.cmu.edu/~crary/819-f09/Strachey67.pdf), Christopher Strachey (note: page 11: currying)
 * [Point-free Program Calculation](http://www4.di.uminho.pt/~mac/Publications/phd.pdf), Manuel Alcino Pereira da Cunha
+* [A tutorial on the universality and expressiveness of fold](http://www.cs.nott.ac.uk/~pszgmh/fold.pdf), Graham Hutton
+* [Intro to FP using Haskell(1998)](https://usi-pl.github.io/lc/sp-2015/doc/Bird_Wadler.%20Introduction%20to%20Functional%20Programming.1ed.pdf), Richard Bird and Philip Wadler
 
 ### Languages/tools to play around with:
 * [Elm](https://elm-lang.org)
