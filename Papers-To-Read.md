@@ -18,6 +18,7 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire](http://axiom-wiki.newsynthesis.org/public/refs/Meijer-db-utwente-40501F46.pdf), E. Meijer, M. Fokkinga, and R. Paterson
 * [Faking It: Simulating Dependent Types in Haskell](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0956796802004355), Conor McBride
 * [Deriving Via or, How to Turn Hand-Written Instances into an Anti-Pattern](https://www.kosmikus.org/DerivingVia/deriving-via-paper.pdf), Baldur Blöndal, Andres Löh, and Ryan Scott
+* [Gradual Refinement Types](https://www.dcc.uchile.cl/TR/2016/TR_DCC-20161107-001.pdf), Nico Lehmann and Éric Tanter
 
 ### Refs from the Software Foundation series:
 * [A Gentle Introduction to Type Classes and Relations in Coq](http://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf), Pierre Castéran
