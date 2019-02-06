@@ -1,4 +1,5 @@
-A list of papers I want to read, hopefully, the list doesn't just grow over time :D
+A list of papers I want to read, hopefully, the list doesn't just grow over time :D 
+(Bolded ones have been read!)
 ### From here and there:
 * [Type Systems](http://lucacardelli.name/papers/typesystems.pdf), Luca Cardelli
 * [Why Functional Programming Matters](https://www.cs.kent.ac.uk/people/staff/dat/miranda/whyfp90.pdf), John Hughes
