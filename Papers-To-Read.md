@@ -20,6 +20,12 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [Faking It: Simulating Dependent Types in Haskell](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0956796802004355), Conor McBride
 * [Deriving Via or, How to Turn Hand-Written Instances into an Anti-Pattern](https://www.kosmikus.org/DerivingVia/deriving-via-paper.pdf), Baldur Blöndal, Andres Löh, and Ryan Scott
 * [Gradual Refinement Types](https://www.dcc.uchile.cl/TR/2016/TR_DCC-20161107-001.pdf), Nico Lehmann and Éric Tanter
+* [Safe Zero-cost Coercions for Haskell](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/coercible.pdf), Joachim Breitner, Richard A. Eisenberg, Simon Peyton Jones, and Stephanie Weirich
+* [True Sums of Products](http://edsko.net/pubs/TrueSumsOfProducts.pdf), Edsko de Vries and Andres Löh
+* [Making implicit parameters explicit](http://www.cs.uu.nl/research/techreps/repo/CS-2005/2005-032.pdf), Atze Dijkstra and S. Doaitse Swierstra
+* [The Essence of the Iterator Pattern](https://www.cs.ox.ac.uk/jeremy.gibbons/publications/iterator.pdf), Jeremy Gibbons and Bruno c. d. s. Oliveira.
+* [A Generic Deriving Mechanism for Haskell](http://www.dreixel.net/research/pdf/gdmh_nocolor.pdf), José Pedro Magalhães, Atze Dijkstra, Johan Jeuring, and Andres Löh
+* [Giving Haskell a Promotion](https://www.seas.upenn.edu/~sweirich/papers/tldi12.pdf), Brent A. Yorgey, Stephanie Weirich, Julien Cretin, Simon Peyton Jones, Dimitrios Vytiniotis, and José Pedro Magalhães
 
 ### Refs from the Software Foundation series:
 * [A Gentle Introduction to Type Classes and Relations in Coq](http://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf), Pierre Castéran
