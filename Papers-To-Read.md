@@ -26,6 +26,12 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [The Essence of the Iterator Pattern](https://www.cs.ox.ac.uk/jeremy.gibbons/publications/iterator.pdf), Jeremy Gibbons and Bruno c. d. s. Oliveira.
 * [A Generic Deriving Mechanism for Haskell](http://www.dreixel.net/research/pdf/gdmh_nocolor.pdf), José Pedro Magalhães, Atze Dijkstra, Johan Jeuring, and Andres Löh
 * [Giving Haskell a Promotion](https://www.seas.upenn.edu/~sweirich/papers/tldi12.pdf), Brent A. Yorgey, Stephanie Weirich, Julien Cretin, Simon Peyton Jones, Dimitrios Vytiniotis, and José Pedro Magalhães
+* [Computational types from a logical perspective](https://www.semanticscholar.org/paper/Computational-Types-from-a-Logical-Perspective-Benton-Bierman/4111588f0d60ed2557a068598f75768db0fe3b00), Benton, P.H., Bierman, G.M., and de Paiva, V.
+* [What the Tortoise said to Achilles](https://www.uni-siegen.de/fb6/phima/lehre/phima10/quellentexte/carroll-tortoise.pdf), Carroll, L.
+* [Origins of recursive function theory](https://ieeexplore.ieee.org/document/4392910), Kleene, S.
+* [Notions of computation and monad](https://core.ac.uk/download/pdf/21173011.pdf), Moggi, E.
+* [Reflections of my advisor: stories of mathematics and mathematicians](https://www.researchgate.net/publication/225247224_Reflections_of_My_Adviser_Stories_of_Mathematics_and_Mathematicians), Shell-Gellasch, A.E.
+* [Propositions as Sessions](https://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-sessions/propositions-as-sessions.pdf), Philip Wadler.
 
 ### Refs from the Software Foundation series:
 * [A Gentle Introduction to Type Classes and Relations in Coq](http://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf), Pierre Castéran
