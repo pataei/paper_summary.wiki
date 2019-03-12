@@ -31,6 +31,10 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [Origins of recursive function theory](https://ieeexplore.ieee.org/document/4392910), Kleene, S.
 * [Reflections of my advisor: stories of mathematics and mathematicians](https://www.researchgate.net/publication/225247224_Reflections_of_My_Adviser_Stories_of_Mathematics_and_Mathematicians), Shell-Gellasch, A.E.
 * [Propositions as Sessions](https://homepages.inf.ed.ac.uk/wadler/papers/propositions-as-sessions/propositions-as-sessions.pdf), Philip Wadler.
+* [FERRY — Database–Supported Program Execution](https://db.inf.uni-tuebingen.de/staticfiles/publications/ferry-sigmod2009.pdf), Torsten Grust, Manuel Mayr, Jan Rittinger, and Tom Schreiber.
+* [Avalanche-Safe LINQ Compilation](http://vldb.org/pvldb/vldb2010/papers/R14.pdf),Torsten Grust, Jan Rittinger, and Tom Schreiber.
+* [Kleisli, a functional query system](https://www.semanticscholar.org/paper/Kleisli%2C-a-functional-query-system-Wong/3f7f766df1ca10ebe30c6026678f9a8e95c64fc2), Limsoon Wong.
+* [Domain Specific Embedded Compilers](https://www.usenix.org/legacy/events/dsl99/full_papers/leijen/leijen.pdf), Daan Leijen and Erik Meijer.
 
 ### Refs from the Software Foundation series:
 * [A Gentle Introduction to Type Classes and Relations in Coq](http://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf), Pierre Castéran
