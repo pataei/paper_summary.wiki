@@ -35,6 +35,9 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [Avalanche-Safe LINQ Compilation](http://vldb.org/pvldb/vldb2010/papers/R14.pdf),Torsten Grust, Jan Rittinger, and Tom Schreiber.
 * [Kleisli, a functional query system](https://www.semanticscholar.org/paper/Kleisli%2C-a-functional-query-system-Wong/3f7f766df1ca10ebe30c6026678f9a8e95c64fc2), Limsoon Wong.
 * [Domain Specific Embedded Compilers](https://www.usenix.org/legacy/events/dsl99/full_papers/leijen/leijen.pdf), Daan Leijen and Erik Meijer.
+* [On understanding types, data abstraction, and polymorphism](http://lucacardelli.name/papers/onunderstanding.a4.pdf), L. Cardelli and P. Wegner.
+* [Abstract types have existential type](http://homepages.inf.ed.ac.uk/gdp/publications/Abstract_existential.pdf), J. C. Mitchell and G. D. Plotkin.
+* [Three approaches to type structure](https://link.springer.com/content/pdf/10.1007/3-540-15198-2_7.pdf), J. C. Reynolds.
 
 ### Refs from the Software Foundation series:
 * [A Gentle Introduction to Type Classes and Relations in Coq](http://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf), Pierre Castéran
