@@ -2,6 +2,7 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 (Bolded ones have been read!)
 ### From here and there:
 * [Type Systems](http://lucacardelli.name/papers/typesystems.pdf), Luca Cardelli
+* [Type classes: an exploration of the design space](https://www.microsoft.com/en-us/research/wp-content/uploads/1997/01/multi.pdf), Simon Peyton Jones, Mark Jones, and Erik Meijer
 * **[Why Functional Programming Matters](https://www.cs.kent.ac.uk/people/staff/dat/miranda/whyfp90.pdf), John Hughes**
 * [An Axiomatic Basis for Computer Programming](https://www.cs.cmu.edu/~crary/819-f09/Hoare69.pdf), C. A. R. Hoare
 * [An Introduction to Operational Semantics and Abstract Machines](https://www.cs.bham.ac.uk/~hxt/research/principles-of-programming-languages-notes.pdf), Hayo Thielecke
