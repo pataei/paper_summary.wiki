@@ -73,3 +73,4 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 ### Books to read just for fun:
 * Proofs from the Book, Martin Aigner and Gunter Ziegler
 * On Numbers and Games, John Conway
+* [Haskell 98 Language and Libraries The Revised Report](https://www.haskell.org/definition/haskell98-report.pdf), S. P. Jones
