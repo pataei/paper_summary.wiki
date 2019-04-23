@@ -19,7 +19,7 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * Algebra of Programming, Richard Bird and Oege de Moor
 * [Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire](http://axiom-wiki.newsynthesis.org/public/refs/Meijer-db-utwente-40501F46.pdf), E. Meijer, M. Fokkinga, and R. Paterson
 * [Faking It: Simulating Dependent Types in Haskell](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0956796802004355), Conor McBride
-* [Deriving Via or, How to Turn Hand-Written Instances into an Anti-Pattern](https://www.kosmikus.org/DerivingVia/deriving-via-paper.pdf), Baldur Blöndal, Andres Löh, and Ryan Scott
+* **[Deriving Via or, How to Turn Hand-Written Instances into an Anti-Pattern](https://www.kosmikus.org/DerivingVia/deriving-via-paper.pdf), Baldur Blöndal, Andres Löh, and Ryan Scott**
 * [Gradual Refinement Types](https://www.dcc.uchile.cl/TR/2016/TR_DCC-20161107-001.pdf), Nico Lehmann and Éric Tanter
 * [Safe Zero-cost Coercions for Haskell](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/coercible.pdf), Joachim Breitner, Richard A. Eisenberg, Simon Peyton Jones, and Stephanie Weirich
 * [True Sums of Products](http://edsko.net/pubs/TrueSumsOfProducts.pdf), Edsko de Vries and Andres Löh
@@ -45,7 +45,7 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [Elaborator Reflection: Extending Idris in Idris](https://davidchristiansen.dk/pubs/elab-reflection.pdf), David Christiansen and Edwin Brady.
 * [Banana Algebra: Compositional Syntactic Language Extension](https://davidchristiansen.dk/pubs/banana-algebra-journal-version.pdf), Jacob Andersena, Claus Brabrandb, and David Raymond Christiansenb.
 * [Reflect on Your Mistakes! Lightweight Domain-Specific Error Messages](https://davidchristiansen.dk/drafts/error-reflection-submission.pdf), David Raymond Christiansen.
-* [Truth of a Proposition, Evidence of a Judgment, Validity of a Proof] (https://www.jstor.org/stable/20116466?seq=1#metadata_info_tab_contents), Per Martin-Löf
+* [Truth of a Proposition, Evidence of a Judgment, Validity of a Proof](https://www.jstor.org/stable/20116466?seq=1#metadata_info_tab_contents), Per Martin-Löf
 
 ### Refs from the Software Foundation series:
 * [A Gentle Introduction to Type Classes and Relations in Coq](http://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf), Pierre Castéran
