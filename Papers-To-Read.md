@@ -56,7 +56,7 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [Introduction to Lambda Calculus](http://www.cse.chalmers.se/research/group/logic/TypesSS05/Extra/geuvers.pdf), Henk Barendregt and Erik Barendsen
 * [Proofs and Types](http://www.paultaylor.eu/stable/prot.pdf), JEAN-YVES GIRARD
 * **[How to Make Ad-hoc Polymorphism Less Ad-hoc](http://people.csail.mit.edu/dnj/teaching/6898/papers/wadler88.pdf), Philip Wadler and Stephen Bolt**
-* [The Expression Problem](http://homepages.inf.ed.ac.uk/wadler/papers/expression/expression.txt), Philip Wadler
+* **[The Expression Problem](http://homepages.inf.ed.ac.uk/wadler/papers/expression/expression.txt), Philip Wadler**
 * [The Implementation of Functional Programming Languages](http://research.microsoft.com/en-us/um/people/simonpj/papers/slpj-book-1987/index.htm), Simon Peyton Jones
 * [Fundamental Concepts in Programming Languages](http://www.cs.cmu.edu/~crary/819-f09/Strachey67.pdf), Christopher Strachey (note: page 11: currying)
 * [Point-free Program Calculation](http://www4.di.uminho.pt/~mac/Publications/phd.pdf), Manuel Alcino Pereira da Cunha
