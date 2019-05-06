@@ -47,6 +47,7 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [Reflect on Your Mistakes! Lightweight Domain-Specific Error Messages](https://davidchristiansen.dk/drafts/error-reflection-submission.pdf), David Raymond Christiansen.
 * [Truth of a Proposition, Evidence of a Judgment, Validity of a Proof](https://www.jstor.org/stable/20116466?seq=1#metadata_info_tab_contents), Per Martin-Löf
 * [Total Functional Programming](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.106.364&rep=rep1&type=pdf), D. A. Turner
+* [Applicative Programming with Effects](http://strictlypositive.org/Idiom.pdf), C. McBride and R. Paterson
 
 ### Refs from the Software Foundation series:
 * [A Gentle Introduction to Type Classes and Relations in Coq](http://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf), Pierre Castéran
