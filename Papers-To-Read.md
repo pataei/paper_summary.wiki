@@ -47,7 +47,7 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [Reflect on Your Mistakes! Lightweight Domain-Specific Error Messages](https://davidchristiansen.dk/drafts/error-reflection-submission.pdf), David Raymond Christiansen.
 * [Truth of a Proposition, Evidence of a Judgment, Validity of a Proof](https://www.jstor.org/stable/20116466?seq=1#metadata_info_tab_contents), Per Martin-Löf
 * [Total Functional Programming](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.106.364&rep=rep1&type=pdf), D. A. Turner
-* [Applicative Programming with Effects](http://strictlypositive.org/Idiom.pdf), C. McBride and R. Paterson
+
 
 ### Refs from the Software Foundation series:
 * [A Gentle Introduction to Type Classes and Relations in Coq](http://www.labri.fr/perso/casteran/CoqArt/TypeClassesTut/typeclassestut.pdf), Pierre Castéran
@@ -65,6 +65,10 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [Intro to FP using Haskell(1998)](https://usi-pl.github.io/lc/sp-2015/doc/Bird_Wadler.%20Introduction%20to%20Functional%20Programming.1ed.pdf), Richard Bird and Philip Wadler
 * [Type classes: an Exploration of the Design Space](https://www.microsoft.com/en-us/research/wp-content/uploads/1997/01/multi.pdf), Simon Peyton Jones, Mark Jones, and Erik Meijer
 * [A system of constructor classes: overloading and implicit higher-order polymorphism](http://web.cecs.pdx.edu/~mpj/pubs/fpca93.pdf), Mark Jones
+* [Applicative Programming with Effects](http://strictlypositive.org/Idiom.pdf), C. McBride and R. Paterson
+* [Essence of the Iterator Pattern](https://www.cs.ox.ac.uk/jeremy.gibbons/publications/iterator.pdf), J. Gibbons and B. Oliveira
+* [Constructing Applicative Functors](http://openaccess.city.ac.uk/1141/1/Constructors.pdf), R. Paterson
+* [Idioms are oblivious, arrows are meticulous, monads are promiscuous](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.187.6750&rep=rep1&type=pdf), S. Lindley, P. Wadler, and J. Yallop
 
 ### Languages/tools to play around with:
 * [Elm](https://elm-lang.org)
