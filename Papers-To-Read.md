@@ -69,6 +69,7 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * [Essence of the Iterator Pattern](https://www.cs.ox.ac.uk/jeremy.gibbons/publications/iterator.pdf), J. Gibbons and B. Oliveira
 * [Constructing Applicative Functors](http://openaccess.city.ac.uk/1141/1/Constructors.pdf), R. Paterson
 * [Idioms are oblivious, arrows are meticulous, monads are promiscuous](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.187.6750&rep=rep1&type=pdf), S. Lindley, P. Wadler, and J. Yallop
+* [Notation as a Tool of Thought](http://www.eecg.toronto.edu/~jzhu/csc326/readings/iverson.pdf), Kenneth E. Iverson
 
 ### Languages/tools to play around with:
 * [Elm](https://elm-lang.org)
