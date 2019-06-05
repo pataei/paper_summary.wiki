@@ -1,7 +1,14 @@
 A list of papers I want to read, hopefully, the list doesn't just grow over time :D 
 (Bolded ones have been read!)
-### From here and there:
+### Books:
 * [Type Systems](http://lucacardelli.name/papers/typesystems.pdf), Luca Cardelli
+* Category Theory for Programmers, Bartosz Milewski
+* Homotopy type theory
+* Certified Programming with Dependent Types: A Pragmatic Introduction to the Coq Proof Assistant, Adam Chlipala
+* Computation and Reasoning: A Type Theory for Computer Science, Zhaohui Luo
+* The implementation of functional programming languages, Simon Peyton Jones 
+
+### From here and there:
 * [Type classes: an exploration of the design space](https://www.microsoft.com/en-us/research/wp-content/uploads/1997/01/multi.pdf), Simon Peyton Jones, Mark Jones, and Erik Meijer
 * **[Why Functional Programming Matters](https://www.cs.kent.ac.uk/people/staff/dat/miranda/whyfp90.pdf), John Hughes**
 * [An Axiomatic Basis for Computer Programming](https://www.cs.cmu.edu/~crary/819-f09/Hoare69.pdf), C. A. R. Hoare
