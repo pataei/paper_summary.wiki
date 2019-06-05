@@ -7,6 +7,8 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * Certified Programming with Dependent Types: A Pragmatic Introduction to the Coq Proof Assistant, Adam Chlipala
 * Computation and Reasoning: A Type Theory for Computer Science, Zhaohui Luo
 * The implementation of functional programming languages, Simon Peyton Jones 
+* Structure and Interpretation of Computer Programs, Harold Abelson and Gerald Jay Sussman with Julie Sussman
+* Gödel, Escher, Bach by Douglas Hofstadter
 
 ### From here and there:
 * [Type classes: an exploration of the design space](https://www.microsoft.com/en-us/research/wp-content/uploads/1997/01/multi.pdf), Simon Peyton Jones, Mark Jones, and Erik Meijer
