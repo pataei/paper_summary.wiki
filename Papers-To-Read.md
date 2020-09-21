@@ -9,6 +9,7 @@ A list of papers I want to read, hopefully, the list doesn't just grow over time
 * The implementation of functional programming languages, Simon Peyton Jones 
 * Structure and Interpretation of Computer Programs, Harold Abelson and Gerald Jay Sussman with Julie Sussman
 * Gödel, Escher, Bach by Douglas Hofstadter
+* [Category Theory for Programmers](https://github.com/hmemcpy/milewski-ctfp-pdf/)
 
 ### From here and there:
 * [Type classes: an exploration of the design space](https://www.microsoft.com/en-us/research/wp-content/uploads/1997/01/multi.pdf), Simon Peyton Jones, Mark Jones, and Erik Meijer
